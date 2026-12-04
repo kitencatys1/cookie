@@ -1,0 +1,12 @@
+App(
+    appid="cookie",
+    name="Cookie",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="cookie_main",
+    stack_size=4 * 1024,
+    fap_category="Games",
+    fap_icon="icon.png",
+    fap_author="",
+    fap_version=(1, 0),
+    fap_description="Bake cookies and buy upgrades ------- Made in shadebox.net",
+)
